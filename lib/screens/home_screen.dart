@@ -502,7 +502,6 @@ class _HomeScreenState extends State<HomeScreen> with WidgetsBindingObserver {
                 text: ' by Yojeet',
                 style: TextStyle(
                   fontWeight: FontWeight.w400,
-                  color: Theme.of(context).colorScheme.grey
                   letterSpacing: -0.5,
                 ),
               ),
